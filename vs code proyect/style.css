@@ -1,0 +1,30 @@
+:root{
+  --bg:#0b0b0b;
+  --card-bg:#fff;
+  --accent:#d9534f;
+}
+*{box-sizing:border-box}
+body{font-family:Segoe UI,Roboto,Arial;background:linear-gradient(180deg,#070707,#1b1b1b);color:#eee;margin:0;padding:16px}
+header{display:flex;align-items:center;justify-content:space-between}
+h1{margin:0;font-size:1.6rem;color:#ffcc00}
+main{max-width:1000px;margin:18px auto}
+#table{display:grid;grid-template-columns:1fr 360px;gap:16px}
+#opponents{padding:8px}
+.opponent{background:rgba(255,255,255,0.03);padding:8px;border-radius:6px}
+#center{display:flex;flex-direction:column;align-items:center;gap:12px}
+.card-slot{width:140px;height:180px;border-radius:10px;background:rgba(255,255,255,0.04);display:flex;align-items:center;justify-content:center;font-weight:700}
+#player-area{grid-column:1 / -1;margin-top:18px}
+#hand{display:flex;gap:8px;flex-wrap:wrap;padding:8px}
+.card{width:92px;height:140px;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#111;font-weight:700;cursor:pointer;user-select:none;box-shadow:0 6px 12px rgba(0,0,0,0.6)}
+.card .top{font-size:12px}
+.card .big{font-size:26px}
+.red{background:#ff4d4d}
+.green{background:#5cd65c}
+.blue{background:#4da6ff}
+.yellow{background:#ffd54f}
+.wild{background:linear-gradient(90deg,#6a0dad,#ff4d4d)}
+.fnaf{background:linear-gradient(90deg,#333,#000);color:#ffcc00}
+#controls{margin-top:10px}
+#controls button{padding:8px 12px;margin-right:8px;border-radius:6px;border:none;cursor:pointer}
+#messages{height:120px;overflow:auto;background:rgba(255,255,255,0.02);padding:8px;border-radius:6px}
+footer{margin-top:18px;color:#aaa}

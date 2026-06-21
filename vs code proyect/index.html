@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FNAF UNO — Juego de cartas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>FNAF UNO</h1>
+    <p>Estilo UNO inspirado en Five Nights at Freddy's</p>
+  </header>
+
+  <main>
+    <section id="table">
+      <div id="opponents">
+        <div class="opponent">CPU: <span id="cpu-count">0</span> cartas</div>
+      </div>
+
+      <div id="center">
+        <div id="discard" class="card-slot">--</div>
+        <div id="deck" class="card-slot">Mazo</div>
+      </div>
+
+      <div id="player-area">
+        <div id="hand"></div>
+        <div id="controls">
+          <button id="btn-draw">Robar</button>
+          <button id="btn-say-uno">UNO!</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="log">
+      <div id="messages"></div>
+    </section>
+  </main>
+
+  <footer>
+    <small>Abre el archivo [index.html](index.html) en tu navegador para jugar.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
